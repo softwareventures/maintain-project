@@ -1151,7 +1151,7 @@ __metadata:
     "@softwareventures/iterable": "npm:3.3.0"
     "@softwareventures/nullable": "npm:3.2.0"
     "@softwareventures/ordered": "npm:2.0.0"
-    "@softwareventures/precise-commits": "npm:4.0.26"
+    "@softwareventures/precise-commits": "npm:4.0.27"
     "@softwareventures/prettier-config": "npm:4.0.0"
     "@softwareventures/promise": "npm:2.0.0"
     "@softwareventures/semantic-release-config": "npm:5.2.0"
@@ -1234,9 +1234,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@softwareventures/precise-commits@npm:4.0.26":
-  version: 4.0.26
-  resolution: "@softwareventures/precise-commits@npm:4.0.26"
+"@softwareventures/precise-commits@npm:4.0.27":
+  version: 4.0.27
+  resolution: "@softwareventures/precise-commits@npm:4.0.27"
   dependencies:
     "@softwareventures/array": "npm:7.0.1"
     "@softwareventures/nullable": "npm:3.2.0"
@@ -1246,13 +1246,13 @@ __metadata:
     mri: "npm:1.2.0"
     ora: "npm:5.4.1"
     rxjs: "npm:7.8.2"
-    tslib: "npm:2.8.1"
+    tslib: "npm:2.9.1"
     unknown: "npm:0.2.6"
   peerDependencies:
     prettier: ^1.8.0 || ^2.0.0 || ^3.0.0
   bin:
     precise-commits: lib/cli.js
-  checksum: 10c0/2a1a8954fad44b65d2036171bb00fa10a933f98a3133d85317989c21bb5b8c9c09ef81a5f29bb8f8f3a1bc40435f1a52cb00253db12a6e4c32bbda041450f5ee
+  checksum: 10c0/e913ea470fe9d850b0004ad5aabf38c9d0a045623978cedd26cc5c281412e1e61ed34a19d8026e5a2801c01fdf5829fc91634eaf8c1cc6d5e276f68d48cbe0f5
   languageName: node
   linkType: hard
 
@@ -8594,10 +8594,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.8.1, tslib@npm:^1.9.3 || ^2.0.0 || ^2.1.0, tslib@npm:^2.0.0, tslib@npm:^2.1.0, tslib@npm:^2.3.1, tslib@npm:^2.6.2":
+"tslib@npm:2.8.1":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62
+  languageName: node
+  linkType: hard
+
+"tslib@npm:2.9.1, tslib@npm:^1.9.3 || ^2.0.0 || ^2.1.0, tslib@npm:^2.0.0, tslib@npm:^2.1.0, tslib@npm:^2.3.1, tslib@npm:^2.6.2":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
   languageName: node
   linkType: hard
 
