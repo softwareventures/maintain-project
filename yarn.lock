@@ -1204,7 +1204,7 @@ __metadata:
     spdx-correct: "npm:3.2.0"
     spdx-license-list: "npm:6.9.0"
     tsimp: "npm:2.0.12"
-    tslib: "npm:2.8.1"
+    tslib: "npm:2.9.1"
     tslint: "npm:6.1.3"
     typescript: "npm:5.9.3"
     unknown: "npm:0.2.6"
